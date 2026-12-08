@@ -1,0 +1,16 @@
+{
+  "devices": [
+    {"name":"h1","role":"operator", "zone":"IT",         "ip":"10.0.0.1","mac":"00:00:00:00:00:01","dpid":2,"port":2},
+    {"name":"h2","role":"hmi",      "zone":"Supervisory","ip":"10.0.0.2","mac":"00:00:00:00:00:02","dpid":3,"port":2},
+    {"name":"h3","role":"plc",      "zone":"Control",    "ip":"10.0.0.3","mac":"00:00:00:00:00:03","dpid":4,"port":2},
+    {"name":"h4","role":"robot",    "zone":"Control",    "ip":"10.0.0.4","mac":"00:00:00:00:00:04","dpid":4,"port":3},
+    {"name":"h5","role":"sensor",   "zone":"Field",      "ip":"10.0.0.5","mac":"00:00:00:00:00:05","dpid":5,"port":2},
+    {"name":"h6","role":"sensor",   "zone":"Field",      "ip":"10.0.0.6","mac":"00:00:00:00:00:06","dpid":5,"port":3},
+    {"name":"h7","role":"untrusted","zone":"Untrusted",  "ip":"10.0.0.7","mac":"00:00:00:00:00:07","dpid":2,"port":3},
+    {"name":"h8","role":"untrusted","zone":"Untrusted",  "ip":"10.0.0.8","mac":"00:00:00:00:00:08","dpid":2,"port":4}
+  ],
+  "trunks": [
+    {"dpid":1,"port":1},{"dpid":1,"port":2},{"dpid":1,"port":3},{"dpid":1,"port":4},
+    {"dpid":2,"port":1},{"dpid":3,"port":1},{"dpid":4,"port":1},{"dpid":5,"port":1}
+  ]
+}

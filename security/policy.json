@@ -1,0 +1,11 @@
+{
+  "default": "deny",
+  "rules": [
+    {"src":"operator","dst":"hmi",  "proto":"tcp", "port":443},
+    {"src":"hmi",     "dst":"plc",  "proto":"tcp", "port":502},
+    {"src":"plc",     "dst":"robot","proto":"tcp", "port":502},
+    {"src":"sensor",  "dst":"plc",  "proto":"udp", "port":5020},
+    {"src":"operator","dst":"hmi",  "proto":"icmp"},
+    {"src":"hmi",     "dst":"plc",  "proto":"icmp"}
+  ]
+}

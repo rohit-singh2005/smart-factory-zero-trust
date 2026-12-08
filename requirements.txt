@@ -1,0 +1,6 @@
+os-ken==3.0.1
+eventlet==0.35.2
+matplotlib
+pandas
+scikit-learn
+joblib

@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+~$*
+
+# College templates (not part of the project)
+Body Format.docx
+Project Report Front Pages.docx
+Project-IV File Front Pages.docx
+
+# Generated ML artefacts
+models/*.pkl
+models/*.joblib
+dataset/raw/*.csv
+dataset/processed/*.csv
